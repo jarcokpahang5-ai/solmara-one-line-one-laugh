@@ -7,7 +7,7 @@ fully self-contained, deterministic, no network.
 
 import os
 
-LINE = "My fridge just sent me a meal plan, and honestly, it's the first time anyone in this house has planned anything."
+LINE = "My fridge just sent me a meal plan, and honestly, it's the first time anyone in this house has planned anything — including me."
 
 
 def main():
